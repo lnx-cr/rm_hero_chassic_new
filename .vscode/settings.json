@@ -1,0 +1,6 @@
+{
+    "files.associations": {
+        "can_receive.h": "c"
+    },
+    "cmake.sourceDirectory": "E:/robomaster/英雄/英雄-底盘/英雄 -最终版 ——比赛版/rm_2--3508 -freertos --第二版 -写代码-英雄/Drivers/CMSIS/DSP/Source/DistanceFunctions"
+}
